@@ -1,0 +1,36 @@
+Variable Analysée : TempsSurvie 
+   * Paramètre Lambda (λ) optimal : 0.6264
+   * Test de Shapiro-Wilk p-value : 1.6520e-22
+   * Test de D'Agostino-Pearson p-value : 1.2074e-18
+   * Forme finale de la distribution : Asymétrie réduite
+
+Variable Analysée : AgeMereActuel 
+   * Paramètre Lambda (λ) optimal : 0.0700
+   * Test de Shapiro-Wilk p-value : 2.2414e-08
+   * Test de D'Agostino-Pearson p-value : 4.2450e-14
+   * Forme finale de la distribution : Asymétrie réduite
+
+Variable Analysée : BirthInterval 
+   * Paramètre Lambda (λ) optimal : -0.2575
+   * Test de Shapiro-Wilk p-value : 4.3448e-05
+   * Test de D'Agostino-Pearson p-value : 3.6219e-03
+   * Forme finale de la distribution : Asymétrie réduite
+
+Variable Analysée : NombreVisitesPrenatales 
+   * Paramètre Lambda (λ) optimal : 0.8080
+   * Test de Shapiro-Wilk p-value : 4.5151e-19
+   * Test de D'Agostino-Pearson p-value : 3.7061e-01
+   * Forme finale de la distribution : Symetrique ou normale (p > 0.05)
+
+Variable Analysée : AgePremierAccouchement 
+   * Paramètre Lambda (λ) optimal : -0.7193
+   * Test de Shapiro-Wilk p-value : 4.1176e-06
+   * Test de D'Agostino-Pearson p-value : 4.3345e-01
+   * Forme finale de la distribution : Symetrique ou normale (p > 0.05)
+
+Variable Analysée : RangNaissance 
+   * Paramètre Lambda (λ) optimal : 0.0560
+   * Test de Shapiro-Wilk p-value : 4.7974e-22
+   * Test de D'Agostino-Pearson p-value : 1.2822e-63
+   * Forme finale de la distribution : Asymétrie réduite
+

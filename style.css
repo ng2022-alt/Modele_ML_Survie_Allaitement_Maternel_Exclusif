@@ -1,0 +1,236 @@
+/* -------------------------------------------------------------------------
+   Feuille de style de l'application Streamlit
+   Prediction de la duree de l'allaitement maternel exclusif (AME)
+   Enquete Demographique et de Sante - Cameroun 2018
+   ------------------------------------------------------------------------- */
+
+/* Arriere-plan general et typographie */
+.stApp {
+    background-color: #fcfdfe !important;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* En-tete de la plateforme */
+.app-header {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.025);
+    margin-bottom: 30px;
+    border-left: 6px solid #2c3e50;
+}
+
+.app-header h1 {
+    color: #2c3e50 !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    margin-bottom: 8px !important;
+    letter-spacing: -0.5px;
+}
+
+.app-header p {
+    color: #7f8c8d !important;
+    font-size: 15px !important;
+    margin: 0 !important;
+    line-height: 1.55;
+}
+
+/* Cartes principales : formulaire, resultats, historique */
+.form-card,
+.results-card,
+.history-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.035);
+    border: 1px solid #eef2f5;
+    margin-bottom: 25px;
+}
+
+/* Titres de sections */
+h2, h3 {
+    color: #34495e !important;
+    font-weight: 600 !important;
+    margin-top: 10px !important;
+}
+
+/* Bouton principal */
+.stButton > button {
+    background-color: #2c3e50 !important;
+    color: #ffffff !important;
+    width: 100% !important;
+    padding: 14px 28px !important;
+    border-radius: 10px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border: none !important;
+    transition: background-color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease !important;
+    box-shadow: 0 4px 12px rgba(44, 62, 80, 0.15) !important;
+}
+
+.stButton > button:hover {
+    background-color: #1a252f !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 16px rgba(44, 62, 80, 0.2) !important;
+}
+
+.stButton > button:focus {
+    outline: 2px solid #3498db !important;
+    outline-offset: 2px !important;
+}
+
+/* Cartes d'indicateurs (KPI) */
+.kpi-container {
+    padding: 24px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f1f2f6;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+    background-color: #ffffff;
+}
+
+.kpi-container:hover {
+    transform: translateY(-2px);
+}
+
+.target-kpi {
+    background-color: #f4faf6;
+    border-top: 5px solid #2ecc71;
+}
+
+.risk-kpi {
+    background-color: #fdf5f4;
+    border-top: 5px solid #e74c3c;
+}
+
+.age-kpi {
+    background-color: #f4f7fa;
+    border-top: 5px solid #3498db;
+}
+
+.vuln-kpi {
+    background-color: #f9f5fa;
+    border-top: 5px solid #9b59b6;
+}
+
+.kpi-title {
+    display: block;
+    font-size: 12px;
+    color: #7f8c8d;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.kpi-value {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 10px 0;
+}
+
+.kpi-delta,
+.kpi-delta-neutral,
+.kpi-delta-age {
+    font-size: 13px;
+    font-weight: 500;
+    display: block;
+}
+
+.kpi-delta         { color: #27ae60; }
+.kpi-delta-neutral { color: #95a5a6; }
+.kpi-delta-age     { color: #2980b9; }
+
+/* Tableau de l'historique */
+[data-testid="stDataFrame"] {
+    border: 1px solid #eef2f5 !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+/* Onglets Streamlit */
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600 !important;
+    color: #7f8c8d !important;
+    padding: 12px 20px !important;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    color: #2c3e50 !important;
+    border-bottom-color: #2c3e50 !important;
+}
+
+/* Expander : selecteur compatible Streamlit >= 1.30 */
+[data-testid="stExpander"] {
+    background-color: #ffffff !important;
+    border: 1px solid #eef2f5 !important;
+    border-radius: 10px !important;
+    margin-bottom: 10px !important;
+}
+
+[data-testid="stExpander"] summary {
+    background-color: #f8f9fa !important;
+    padding: 12px 15px !important;
+    font-weight: 600 !important;
+    color: #2c3e50 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stExpander"] summary:hover {
+    background-color: #eef2f5 !important;
+}
+
+/* Champs de saisie */
+input, textarea, select {
+    border-radius: 8px !important;
+    border: 1px solid #dfe6ec !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #2c3e50 !important;
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(44, 62, 80, 0.15) !important;
+}
+
+/* Divers ajustements de lisibilite */
+.stMarkdown p {
+    color: #2c3e50;
+    line-height: 1.55;
+}
+
+.stCaption, .stMarkdown small {
+    color: #7f8c8d !important;
+    font-size: 12px !important;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eef2f5;
+    margin: 30px 0;
+}
+
+/* Mise en page responsive */
+@media (max-width: 900px) {
+    .app-header {
+        padding: 20px;
+    }
+
+    .app-header h1 {
+        font-size: 22px !important;
+    }
+
+    .form-card,
+    .results-card,
+    .history-section {
+        padding: 20px;
+    }
+
+    .kpi-value {
+        font-size: 26px;
+    }
+}

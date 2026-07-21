@@ -1,0 +1,30 @@
+--- VARIABLE ANALYSÉE : TempsSurvie ---
+   * ÉTAT INITIAL : Shapiro-Wilk p = 2.0133e-20 | D'Agostino p = 6.6120e-73
+   * BOX-COX (λ = 0.626) : Shapiro-Wilk p = 1.6520e-22 | D'Agostino p = 1.2074e-18
+   * YEO-JOHNSON (λ = 0.706) : Shapiro-Wilk p = 1.3775e-20 | D'Agostino p = 3.1620e-58
+
+--- VARIABLE ANALYSÉE : AgeMereActuel ---
+   * ÉTAT INITIAL : Shapiro-Wilk p = 9.3126e-13 | D'Agostino p = 4.5953e-10
+   * BOX-COX (λ = 0.070) : Shapiro-Wilk p = 2.2414e-08 | D'Agostino p = 4.2450e-14
+   * YEO-JOHNSON (λ = 0.038) : Shapiro-Wilk p = 2.0648e-08 | D'Agostino p = 3.0216e-14
+
+--- VARIABLE ANALYSÉE : BirthInterval ---
+   * ÉTAT INITIAL : Shapiro-Wilk p = 2.8259e-31 | D'Agostino p = 2.9115e-104
+   * BOX-COX (λ = -0.258) : Shapiro-Wilk p = 4.3448e-05 | D'Agostino p = 3.6219e-03
+   * YEO-JOHNSON (λ = -0.300) : Shapiro-Wilk p = 8.0284e-05 | D'Agostino p = 6.4474e-03
+
+--- VARIABLE ANALYSÉE : NombreVisitesPrenatales ---
+   * ÉTAT INITIAL : Shapiro-Wilk p = 2.7845e-18 | D'Agostino p = 5.7843e-04
+   * BOX-COX (λ = 0.808) : Shapiro-Wilk p = 4.5151e-19 | D'Agostino p = 3.7061e-01
+   * YEO-JOHNSON (λ = 0.808) : Shapiro-Wilk p = 4.5151e-19 | D'Agostino p = 3.7061e-01
+
+--- VARIABLE ANALYSÉE : AgePremierAccouchement ---
+   * ÉTAT INITIAL : Shapiro-Wilk p = 8.7180e-20 | D'Agostino p = 6.6715e-32
+   * BOX-COX (λ = -0.719) : Shapiro-Wilk p = 4.1176e-06 | D'Agostino p = 4.3345e-01
+   * YEO-JOHNSON (λ = -0.808) : Shapiro-Wilk p = 3.9366e-06 | D'Agostino p = 3.9497e-01
+
+--- VARIABLE ANALYSÉE : RangNaissance ---
+   * ÉTAT INITIAL : Shapiro-Wilk p = 3.9526e-27 | D'Agostino p = 4.1209e-36
+   * BOX-COX (λ = 0.056) : Shapiro-Wilk p = 4.7974e-22 | D'Agostino p = 1.2822e-63
+   * YEO-JOHNSON (λ = -0.203) : Shapiro-Wilk p = 5.0447e-22 | D'Agostino p = 3.0430e-74
+

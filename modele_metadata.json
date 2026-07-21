@@ -1,0 +1,219 @@
+{
+  "meilleurs_params": {
+    "max_features": "sqrt",
+    "min_samples_leaf": 15,
+    "min_samples_split": 15,
+    "n_estimators": 200
+  },
+  "c_index_validation_cv": 0.5454,
+  "c_index_stress_test": 0.5441,
+  "interpretation": "Faible — Pouvoir discriminant insuffisant",
+  "n_observations": 9733,
+  "n_features_brutes": 13,
+  "n_features_encodees": 44,
+  "colonnes_modele": [
+    "AgeMere",
+    "VisitesPrenatales",
+    "RangNaissance",
+    "EducationMere_1",
+    "EducationMere_2",
+    "EducationMere_3",
+    "MilieuResidence_2",
+    "IndiceRichesse_2",
+    "IndiceRichesse_3",
+    "IndiceRichesse_4",
+    "IndiceRichesse_5",
+    "StatutMatrimonial_1",
+    "StatutMatrimonial_2",
+    "StatutMatrimonial_3",
+    "StatutMatrimonial_4",
+    "StatutMatrimonial_5",
+    "ActiviteEconomique_1",
+    "LieuAccouchement_12",
+    "LieuAccouchement_21",
+    "LieuAccouchement_22",
+    "LieuAccouchement_23",
+    "LieuAccouchement_26",
+    "LieuAccouchement_31",
+    "LieuAccouchement_32",
+    "LieuAccouchement_33",
+    "LieuAccouchement_34",
+    "LieuAccouchement_36",
+    "LieuAccouchement_96",
+    "AccouchementCesar_1",
+    "SexeEnfant_2",
+    "TypeNaissance_1",
+    "TypeNaissance_2",
+    "TypeNaissance_3",
+    "InitiationAllaitement_1",
+    "InitiationAllaitement_2",
+    "InitiationAllaitement_3",
+    "InitiationAllaitement_4",
+    "InitiationAllaitement_5",
+    "InitiationAllaitement_6",
+    "InitiationAllaitement_7",
+    "InitiationAllaitement_8",
+    "InitiationAllaitement_9",
+    "InitiationAllaitement_10",
+    "InitiationAllaitement_98"
+  ],
+  "variables_features": [
+    "AgeMere",
+    "EducationMere",
+    "MilieuResidence",
+    "IndiceRichesse",
+    "StatutMatrimonial",
+    "ActiviteEconomique",
+    "VisitesPrenatales",
+    "LieuAccouchement",
+    "AccouchementCesar",
+    "SexeEnfant",
+    "RangNaissance",
+    "TypeNaissance",
+    "InitiationAllaitement"
+  ],
+  "vars_categoriques": [
+    "EducationMere",
+    "MilieuResidence",
+    "IndiceRichesse",
+    "StatutMatrimonial",
+    "ActiviteEconomique",
+    "LieuAccouchement",
+    "AccouchementCesar",
+    "SexeEnfant",
+    "TypeNaissance",
+    "InitiationAllaitement"
+  ],
+  "variables_config": {
+    "AgeMere": {
+      "type": "continue",
+      "label": "Âge de la mère (ans)",
+      "min": 15,
+      "max": 49,
+      "defaut": 25
+    },
+    "VisitesPrenatales": {
+      "type": "continue",
+      "label": "Nombre de visites prénatales",
+      "min": 0,
+      "max": 18,
+      "defaut": 4
+    },
+    "RangNaissance": {
+      "type": "continue",
+      "label": "Rang de naissance de l'enfant",
+      "min": 1,
+      "max": 15,
+      "defaut": 1
+    },
+    "EducationMere": {
+      "type": "categorielle",
+      "label": "Niveau d'éducation de la mère",
+      "modalites": {
+        "0": "Aucune instruction",
+        "1": "Primaire",
+        "2": "Secondaire",
+        "3": "Supérieur"
+      }
+    },
+    "MilieuResidence": {
+      "type": "categorielle",
+      "label": "Milieu de résidence",
+      "modalites": {
+        "1": "Urbain",
+        "2": "Rural"
+      }
+    },
+    "IndiceRichesse": {
+      "type": "categorielle",
+      "label": "Indice de richesse du ménage",
+      "modalites": {
+        "1": "Le plus pauvre",
+        "2": "Pauvre",
+        "3": "Moyen",
+        "4": "Riche",
+        "5": "Le plus riche"
+      }
+    },
+    "StatutMatrimonial": {
+      "type": "categorielle",
+      "label": "Statut matrimonial",
+      "modalites": {
+        "0": "Jamais mariée",
+        "1": "Mariée / En union",
+        "2": "Vivant ensemble",
+        "3": "Veuve",
+        "4": "Divorcée",
+        "5": "Séparée"
+      }
+    },
+    "ActiviteEconomique": {
+      "type": "categorielle",
+      "label": "Activité économique",
+      "modalites": {
+        "0": "Ne travaille pas",
+        "1": "Travaille actuellement"
+      }
+    },
+    "LieuAccouchement": {
+      "type": "categorielle",
+      "label": "Lieu d'accouchement",
+      "modalites": {
+        "11": "Domicile de la répondante",
+        "12": "Autre domicile",
+        "21": "Hôpital public",
+        "22": "Centre de santé public",
+        "23": "Autre structure publique",
+        "31": "Hôpital / Clinique privé",
+        "32": "Centre de santé privé",
+        "33": "Centre confessionnel / ONG",
+        "34": "Autre structure privée",
+        "36": "Autre structure privée médicale",
+        "96": "Autre lieu"
+      }
+    },
+    "AccouchementCesar": {
+      "type": "categorielle",
+      "label": "Accouchement par césarienne",
+      "modalites": {
+        "0": "Non (voie basse)",
+        "1": "Oui (césarienne)"
+      }
+    },
+    "SexeEnfant": {
+      "type": "categorielle",
+      "label": "Sexe de l'enfant",
+      "modalites": {
+        "1": "Masculin",
+        "2": "Féminin"
+      }
+    },
+    "TypeNaissance": {
+      "type": "categorielle",
+      "label": "Type de naissance",
+      "modalites": {
+        "0": "Unique (singleton)",
+        "1": "Jumeau (1er)",
+        "2": "Jumeau (2ème)",
+        "3": "Triplé ou plus"
+      }
+    },
+    "InitiationAllaitement": {
+      "type": "categorielle",
+      "label": "Délai d'initiation de l'allaitement",
+      "modalites": {
+        "0": "Immédiatement (< 1 heure)",
+        "1": "Entre 1 et 23 heures",
+        "2": "1 jour après",
+        "3": "2 jours après",
+        "4": "3 jours après",
+        "5": "4 jours après",
+        "6": "5 jours après",
+        "7": "6 jours après",
+        "8": "7 jours ou plus",
+        "9": "Ne sait pas",
+        "98": "Jamais allaité"
+      }
+    }
+  }
+}

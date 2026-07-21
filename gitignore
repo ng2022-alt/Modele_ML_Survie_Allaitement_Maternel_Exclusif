@@ -1,0 +1,19 @@
+# Environnements
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Sorties générées
+resultats/
+graphiques/
+modeles_sauvegardes/*.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db

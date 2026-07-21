@@ -1,0 +1,134 @@
+Repartition Fréquentielle (ordre decroissant) : StatutCensure 
+ Code                    Libelle  Effectif  Pourcentage
+    1 Arrêt de l'AME (Événement)       582    57.623762
+    0 Toujours allaité (Censuré)       428    42.376238
+
+Repartition Fréquentielle (ordre decroissant) : GroupeAgeMere 
+ Code   Libelle  Effectif  Pourcentage
+    3 25-29 ans       274    27.128713
+    2 20-24 ans       257    25.445545
+    4 30-34 ans       188    18.613861
+    1 15-19 ans       154    15.247525
+    5 35-39 ans       106    10.495050
+    6 40-44 ans        25     2.475248
+    7 45-49 ans         6     0.594059
+
+Repartition Fréquentielle (ordre decroissant) : StatutMatrimonial 
+ Code                                  Libelle  Effectif  Pourcentage
+    1               Mariée / En union actuelle       815    80.693069
+    0                            Jamais mariée       143    14.158416
+    2 Rupture d'union (Veuve/Divorcée/Séparée)        52     5.148515
+
+Repartition Fréquentielle (ordre decroissant) : TypeNaissance 
+ Code                              Libelle  Effectif  Pourcentage
+    0                     Naissance unique       973    96.336634
+    1 Naissance multiple (Jumeaux/Triplés)        19     1.881188
+
+Repartition Fréquentielle (ordre decroissant) : InitiationAllaitement 
+ Code                         Libelle  Effectif  Pourcentage
+ 99.0           Non déclaré / Inconnu       546    54.059406
+  0.0 Mise au sein précoce (<1 heure)       464    45.940594
+
+Repartition Fréquentielle (ordre decroissant) : Region 
+ Code                Libelle  Effectif  Pourcentage
+    5           Extrême-Nord       132    13.069307
+    2  Centre (Hors Yaoundé)       118    11.683168
+    7                   Nord       118    11.683168
+    9                  Ouest       112    11.089109
+    4                    Est       110    10.891089
+   10                    Sud        90     8.910891
+    1               Adamaoua        75     7.425743
+    3                 Douala        67     6.633663
+    6 Littoral (Hors Douala)        66     6.534653
+    8             Nord-Ouest        55     5.445545
+   12                Yaoundé        50     4.950495
+   11              Sud-Ouest        17     1.683168
+
+Repartition Fréquentielle (ordre decroissant) : MilieuResidence 
+ Code Libelle  Effectif  Pourcentage
+    2   Rural       562    55.643564
+    1  Urbain       448    44.356436
+
+Repartition Fréquentielle (ordre decroissant) : NiveauEducation 
+ Code                    Libelle  Effectif  Pourcentage
+    2                 Secondaire       420    41.584158
+    1                   Primaire       316    31.287129
+    0 Aucun niveau d'instruction       222    21.980198
+    3                  Supérieur        52     5.148515
+
+Repartition Fréquentielle (ordre decroissant) : IndiceRichesse 
+ Code     Libelle  Effectif  Pourcentage
+    3       Moyen       251    24.851485
+    2      Pauvre       238    23.564356
+    4       Riche       194    19.207921
+    1 Plus pauvre       189    18.712871
+    5  Plus riche       138    13.663366
+
+Repartition Fréquentielle (ordre decroissant) : SexeEnfant 
+ Code  Libelle  Effectif  Pourcentage
+    1 Masculin       534    52.871287
+    2  Féminin       476    47.128713
+
+Repartition Fréquentielle (ordre decroissant) : LieuAccouchement 
+ Code                                            Libelle  Effectif  Pourcentage
+   11                             Autre domicile / tiers       309    30.594059
+   22               Centre de santé intégré (CSI public)       229    22.673267
+   21 Hôpital public (Général/Central/Régional/District)       171    16.930693
+   23                           Autre structure publique        66     6.534653
+   31        Hôpital / Clinique du secteur privé médical        61     6.039604
+   32                             Autre structure privée        60     5.940594
+   12                Chez une accoucheuse traditionnelle        22     2.178218
+   96                                         Autre lieu         4     0.396040
+
+Repartition Fréquentielle (ordre decroissant) : AccouchementCesar 
+ Code    Libelle  Effectif  Pourcentage
+    0 Voie basse       968    95.841584
+    1 Césarienne        42     4.158416
+
+Repartition Fréquentielle (ordre decroissant) : TravailActuelMere 
+ Code                Libelle  Effectif  Pourcentage
+    1 Travaille actuellement       567    56.138614
+    0       Ne travaille pas       443    43.861386
+
+Repartition Fréquentielle (ordre decroissant) : AssuranceMaladie 
+ Code                            Libelle  Effectif  Pourcentage
+    0                        Non assurée       993    98.316832
+    1 Couverte par une assurance maladie        17     1.683168
+
+Repartition Fréquentielle (ordre decroissant) : ReligionFemme 
+ Code                          Libelle  Effectif  Pourcentage
+    1                       Catholique       358    35.445545
+    2                      Protestante       277    27.425743
+    4                        Musulmane       265    26.237624
+    3                 Autre chrétienne        78     7.722772
+    5 Animiste / Autre / Sans religion        15     1.485149
+
+Repartition Fréquentielle (ordre decroissant) : ProfessionFemme 
+ Code                                Libelle  Effectif  Pourcentage
+    0     Sans profession / Ne travaille pas       367    36.336634
+    4 Agriculture (Indépendante / Employeur)       325    32.178218
+    3                      Commerce et Vente       154    15.247525
+    7                               Services        78     7.722772
+    8                     Ouvriers qualifiés        63     6.237624
+    2                     Employés de bureau        12     1.188119
+    9                 Ouvriers non qualifiés         6     0.594059
+    1        Cadres et Professions libérales         5     0.495050
+
+Repartition Fréquentielle (ordre decroissant) : FrequenceLeclureJournaux 
+ Code                       Libelle  Effectif  Pourcentage
+    0                   Pas du tout       862    85.346535
+    1  Moins d'une fois par semaine       120    11.881188
+    2 Au moins une fois par semaine        28     2.772277
+
+Repartition Fréquentielle (ordre decroissant) : FrequenceEcouteRadio 
+ Code                       Libelle  Effectif  Pourcentage
+    0                   Pas du tout       655    64.851485
+    1  Moins d'une fois par semaine       219    21.683168
+    2 Au moins une fois par semaine       136    13.465347
+
+Repartition Fréquentielle (ordre decroissant) : FrequenceVisionnageTV 
+ Code                       Libelle  Effectif  Pourcentage
+    0                   Pas du tout       502    49.702970
+    2 Au moins une fois par semaine       378    37.425743
+    1  Moins d'une fois par semaine       130    12.871287
+

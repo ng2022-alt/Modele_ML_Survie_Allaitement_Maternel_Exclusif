@@ -1,0 +1,392 @@
+ ÉTUDE DES COVARIABLES CATÉGORIELLES VS STATUT DE CENSURE 
+Variable : StatutCensure vs StatutCensure
+   -> Chi-deux = 1005.91 | p-value = 9.3299e-221 | V de Cramer = 0.9980
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : GroupeAgeMere vs StatutCensure
+   -> Chi-deux = 5.66 | p-value = 4.6207e-01 | V de Cramer = 0.0749
+   -> Conclusion : Non significatif
+
+Variable : StatutMatrimonial vs StatutCensure
+   -> Chi-deux = 5.92 | p-value = 5.1722e-02 | V de Cramer = 0.0766
+   -> Conclusion : Non significatif
+
+Variable : TypeNaissance vs StatutCensure
+   -> Chi-deux = 0.34 | p-value = 8.4374e-01 | V de Cramer = 0.0183
+   -> Conclusion : Non significatif
+
+Variable : InitiationAllaitement vs StatutCensure
+   -> Chi-deux = 6.45 | p-value = 1.1104e-02 | V de Cramer = 0.0799
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : Region vs StatutCensure
+   -> Chi-deux = 53.21 | p-value = 1.6454e-07 | V de Cramer = 0.2295
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : MilieuResidence vs StatutCensure
+   -> Chi-deux = 1.23 | p-value = 2.6732e-01 | V de Cramer = 0.0349
+   -> Conclusion : Non significatif
+
+Variable : NiveauEducation vs StatutCensure
+   -> Chi-deux = 10.66 | p-value = 1.3688e-02 | V de Cramer = 0.1028
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : IndiceRichesse vs StatutCensure
+   -> Chi-deux = 16.26 | p-value = 2.6885e-03 | V de Cramer = 0.1269
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : SexeEnfant vs StatutCensure
+   -> Chi-deux = 0.55 | p-value = 4.6023e-01 | V de Cramer = 0.0232
+   -> Conclusion : Non significatif
+
+Variable : LieuAccouchement vs StatutCensure
+   -> Chi-deux = 24.70 | p-value = 3.3176e-03 | V de Cramer = 0.1564
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : AccouchementCesar vs StatutCensure
+   -> Chi-deux = 0.29 | p-value = 5.8722e-01 | V de Cramer = 0.0171
+   -> Conclusion : Non significatif
+
+Variable : TravailActuelMere vs StatutCensure
+   -> Chi-deux = 0.76 | p-value = 3.8476e-01 | V de Cramer = 0.0273
+   -> Conclusion : Non significatif
+
+Variable : AssuranceMaladie vs StatutCensure
+   -> Chi-deux = 4.52 | p-value = 3.3461e-02 | V de Cramer = 0.0669
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : ReligionFemme vs StatutCensure
+   -> Chi-deux = 14.59 | p-value = 2.3716e-02 | V de Cramer = 0.1202
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : ProfessionFemme vs StatutCensure
+   -> Chi-deux = 2.73 | p-value = 9.0892e-01 | V de Cramer = 0.0520
+   -> Conclusion : Non significatif
+
+Variable : FrequenceLeclureJournaux vs StatutCensure
+   -> Chi-deux = 1.73 | p-value = 4.2163e-01 | V de Cramer = 0.0414
+   -> Conclusion : Non significatif
+
+Variable : FrequenceEcouteRadio vs StatutCensure
+   -> Chi-deux = 12.58 | p-value = 1.8553e-03 | V de Cramer = 0.1116
+   -> Conclusion : Significatif (p < 0.05)
+
+Variable : FrequenceVisionnageTV vs StatutCensure
+   -> Chi-deux = 14.46 | p-value = 7.2583e-04 | V de Cramer = 0.1196
+   -> Conclusion : Significatif (p < 0.05)
+
+
+ ÉTUDE DES COVARIABLES CATÉGORIELLES VS TEMPS DE SURVIE 
+Variable : TempsSurvie selon StatutCensure
+ - Test de Kruskal-Wallis : H-Stat = 30.84 | p-value = 2.8076e-08
+ - Conclusion : Significatif
+
+Variable : TempsSurvie selon GroupeAgeMere
+ - Test de Kruskal-Wallis : H-Stat = 14.93 | p-value = 2.0841e-02
+ - Conclusion : Significatif
+
+Variable : TempsSurvie selon StatutMatrimonial
+ - Test de Kruskal-Wallis : H-Stat = 0.49 | p-value = 7.8113e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon TypeNaissance
+ - Test de Kruskal-Wallis : H-Stat = 1.31 | p-value = 5.1976e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon InitiationAllaitement
+ - Test de Kruskal-Wallis : H-Stat = 3.54 | p-value = 5.9871e-02
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon Region
+ - Test de Kruskal-Wallis : H-Stat = 8.92 | p-value = 6.2965e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon MilieuResidence
+ - Test de Kruskal-Wallis : H-Stat = 8.43 | p-value = 3.6883e-03
+ - Conclusion : Significatif
+
+Variable : TempsSurvie selon NiveauEducation
+ - Test de Kruskal-Wallis : H-Stat = 1.09 | p-value = 7.7930e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon IndiceRichesse
+ - Test de Kruskal-Wallis : H-Stat = 2.74 | p-value = 6.0161e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon SexeEnfant
+ - Test de Kruskal-Wallis : H-Stat = 1.61 | p-value = 2.0499e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon LieuAccouchement
+ - Test de Kruskal-Wallis : H-Stat = 16.02 | p-value = 6.6484e-02
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon AccouchementCesar
+ - Test de Kruskal-Wallis : H-Stat = 2.85 | p-value = 9.1402e-02
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon TravailActuelMere
+ - Test de Kruskal-Wallis : H-Stat = 16.57 | p-value = 4.6845e-05
+ - Conclusion : Significatif
+
+Variable : TempsSurvie selon AssuranceMaladie
+ - Test de Kruskal-Wallis : H-Stat = 0.07 | p-value = 7.9027e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon ReligionFemme
+ - Test de Kruskal-Wallis : H-Stat = 10.69 | p-value = 9.8347e-02
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon ProfessionFemme
+ - Test de Kruskal-Wallis : H-Stat = 15.29 | p-value = 3.2484e-02
+ - Conclusion : Significatif
+
+Variable : TempsSurvie selon FrequenceLeclureJournaux
+ - Test de Kruskal-Wallis : H-Stat = 1.70 | p-value = 4.2765e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon FrequenceEcouteRadio
+ - Test de Kruskal-Wallis : H-Stat = 0.17 | p-value = 9.1811e-01
+ - Conclusion : Non significatif
+
+Variable : TempsSurvie selon FrequenceVisionnageTV
+ - Test de Kruskal-Wallis : H-Stat = 0.64 | p-value = 7.2462e-01
+ - Conclusion : Non significatif
+
+
+ ÉTUDE DES COVARIABLES QUANTITATIVES VS TEMPS DE SURVIE 
+Variable : TempsSurvie vs AgeMereActuel
+   -> Coefficient de Spearman (rho) : 0.0477 | p-value = 1.2950e-01
+
+
+ MATRICE DE CORRÉLATION BIVARIÉE & VIF 
+Matrice de corrélation linéaire bivariée de Pearson (Extrait des fortes liaisons > 0.4) :
+AgeMereActuel            GroupeAgeMere              0.973327
+IndiceRichesse           FrequenceVisionnageTV      0.731436
+TravailActuelMere        ProfessionFemme            0.698620
+AgeMereActuel            RangNaissance              0.673001
+RangNaissance            GroupeAgeMere              0.667102
+IndiceRichesse           MilieuResidence            0.631244
+NiveauEducation          IndiceRichesse             0.567498
+FrequenceVisionnageTV    NiveauEducation            0.529104
+                         FrequenceEcouteRadio       0.480579
+                         MilieuResidence            0.480328
+NombreVisitesPrenatales  IndiceRichesse             0.438695
+FrequenceVisionnageTV    NombreVisitesPrenatales    0.405362
+
+Résultats détaillés du VIF par variable et modalité :
+                Variable       VIF
+           AgeMereActuel 26.378363
+           BirthInterval  1.839226
+ NombreVisitesPrenatales  1.446635
+  AgePremierAccouchement  3.963400
+           RangNaissance  7.047354
+           StatutCensure  1.048977
+           GroupeAgeMere 19.882170
+       StatutMatrimonial  1.050761
+           TypeNaissance  1.062609
+   InitiationAllaitement  1.059688
+                  Region  1.154811
+         MilieuResidence  1.791717
+         NiveauEducation  1.849470
+          IndiceRichesse  3.288076
+              SexeEnfant  1.030221
+        LieuAccouchement  1.319605
+       AccouchementCesar  1.101042
+       TravailActuelMere  2.165053
+        AssuranceMaladie  1.088179
+           ReligionFemme  1.053362
+         ProfessionFemme  2.112731
+FrequenceLeclureJournaux  1.290042
+    FrequenceEcouteRadio  1.454971
+   FrequenceVisionnageTV  2.702442
+
+Conclusion du diagnostic de colinéarité : ATTENTION (Présence de colinéarité élevée > 5, certaines modalités partagent de la variance) | VIF maximum observé = 26.38
+Variable : TempsSurvie vs BirthInterval
+   -> Coefficient de Spearman (rho) : nan | p-value = nan
+
+
+ MATRICE DE CORRÉLATION BIVARIÉE & VIF 
+Matrice de corrélation linéaire bivariée de Pearson (Extrait des fortes liaisons > 0.4) :
+AgeMereActuel            GroupeAgeMere              0.973327
+IndiceRichesse           FrequenceVisionnageTV      0.731436
+TravailActuelMere        ProfessionFemme            0.698620
+AgeMereActuel            RangNaissance              0.673001
+RangNaissance            GroupeAgeMere              0.667102
+IndiceRichesse           MilieuResidence            0.631244
+NiveauEducation          IndiceRichesse             0.567498
+FrequenceVisionnageTV    NiveauEducation            0.529104
+                         FrequenceEcouteRadio       0.480579
+                         MilieuResidence            0.480328
+NombreVisitesPrenatales  IndiceRichesse             0.438695
+FrequenceVisionnageTV    NombreVisitesPrenatales    0.405362
+
+Résultats détaillés du VIF par variable et modalité :
+                Variable       VIF
+           AgeMereActuel 26.378363
+           BirthInterval  1.839226
+ NombreVisitesPrenatales  1.446635
+  AgePremierAccouchement  3.963400
+           RangNaissance  7.047354
+           StatutCensure  1.048977
+           GroupeAgeMere 19.882170
+       StatutMatrimonial  1.050761
+           TypeNaissance  1.062609
+   InitiationAllaitement  1.059688
+                  Region  1.154811
+         MilieuResidence  1.791717
+         NiveauEducation  1.849470
+          IndiceRichesse  3.288076
+              SexeEnfant  1.030221
+        LieuAccouchement  1.319605
+       AccouchementCesar  1.101042
+       TravailActuelMere  2.165053
+        AssuranceMaladie  1.088179
+           ReligionFemme  1.053362
+         ProfessionFemme  2.112731
+FrequenceLeclureJournaux  1.290042
+    FrequenceEcouteRadio  1.454971
+   FrequenceVisionnageTV  2.702442
+
+Conclusion du diagnostic de colinéarité : ATTENTION (Présence de colinéarité élevée > 5, certaines modalités partagent de la variance) | VIF maximum observé = 26.38
+Variable : TempsSurvie vs NombreVisitesPrenatales
+   -> Coefficient de Spearman (rho) : nan | p-value = nan
+
+
+ MATRICE DE CORRÉLATION BIVARIÉE & VIF 
+Matrice de corrélation linéaire bivariée de Pearson (Extrait des fortes liaisons > 0.4) :
+AgeMereActuel            GroupeAgeMere              0.973327
+IndiceRichesse           FrequenceVisionnageTV      0.731436
+TravailActuelMere        ProfessionFemme            0.698620
+AgeMereActuel            RangNaissance              0.673001
+RangNaissance            GroupeAgeMere              0.667102
+IndiceRichesse           MilieuResidence            0.631244
+NiveauEducation          IndiceRichesse             0.567498
+FrequenceVisionnageTV    NiveauEducation            0.529104
+                         FrequenceEcouteRadio       0.480579
+                         MilieuResidence            0.480328
+NombreVisitesPrenatales  IndiceRichesse             0.438695
+FrequenceVisionnageTV    NombreVisitesPrenatales    0.405362
+
+Résultats détaillés du VIF par variable et modalité :
+                Variable       VIF
+           AgeMereActuel 26.378363
+           BirthInterval  1.839226
+ NombreVisitesPrenatales  1.446635
+  AgePremierAccouchement  3.963400
+           RangNaissance  7.047354
+           StatutCensure  1.048977
+           GroupeAgeMere 19.882170
+       StatutMatrimonial  1.050761
+           TypeNaissance  1.062609
+   InitiationAllaitement  1.059688
+                  Region  1.154811
+         MilieuResidence  1.791717
+         NiveauEducation  1.849470
+          IndiceRichesse  3.288076
+              SexeEnfant  1.030221
+        LieuAccouchement  1.319605
+       AccouchementCesar  1.101042
+       TravailActuelMere  2.165053
+        AssuranceMaladie  1.088179
+           ReligionFemme  1.053362
+         ProfessionFemme  2.112731
+FrequenceLeclureJournaux  1.290042
+    FrequenceEcouteRadio  1.454971
+   FrequenceVisionnageTV  2.702442
+
+Conclusion du diagnostic de colinéarité : ATTENTION (Présence de colinéarité élevée > 5, certaines modalités partagent de la variance) | VIF maximum observé = 26.38
+Variable : TempsSurvie vs AgePremierAccouchement
+   -> Coefficient de Spearman (rho) : 0.0313 | p-value = 3.2012e-01
+
+
+ MATRICE DE CORRÉLATION BIVARIÉE & VIF 
+Matrice de corrélation linéaire bivariée de Pearson (Extrait des fortes liaisons > 0.4) :
+AgeMereActuel            GroupeAgeMere              0.973327
+IndiceRichesse           FrequenceVisionnageTV      0.731436
+TravailActuelMere        ProfessionFemme            0.698620
+AgeMereActuel            RangNaissance              0.673001
+RangNaissance            GroupeAgeMere              0.667102
+IndiceRichesse           MilieuResidence            0.631244
+NiveauEducation          IndiceRichesse             0.567498
+FrequenceVisionnageTV    NiveauEducation            0.529104
+                         FrequenceEcouteRadio       0.480579
+                         MilieuResidence            0.480328
+NombreVisitesPrenatales  IndiceRichesse             0.438695
+FrequenceVisionnageTV    NombreVisitesPrenatales    0.405362
+
+Résultats détaillés du VIF par variable et modalité :
+                Variable       VIF
+           AgeMereActuel 26.378363
+           BirthInterval  1.839226
+ NombreVisitesPrenatales  1.446635
+  AgePremierAccouchement  3.963400
+           RangNaissance  7.047354
+           StatutCensure  1.048977
+           GroupeAgeMere 19.882170
+       StatutMatrimonial  1.050761
+           TypeNaissance  1.062609
+   InitiationAllaitement  1.059688
+                  Region  1.154811
+         MilieuResidence  1.791717
+         NiveauEducation  1.849470
+          IndiceRichesse  3.288076
+              SexeEnfant  1.030221
+        LieuAccouchement  1.319605
+       AccouchementCesar  1.101042
+       TravailActuelMere  2.165053
+        AssuranceMaladie  1.088179
+           ReligionFemme  1.053362
+         ProfessionFemme  2.112731
+FrequenceLeclureJournaux  1.290042
+    FrequenceEcouteRadio  1.454971
+   FrequenceVisionnageTV  2.702442
+
+Conclusion du diagnostic de colinéarité : ATTENTION (Présence de colinéarité élevée > 5, certaines modalités partagent de la variance) | VIF maximum observé = 26.38
+Variable : TempsSurvie vs RangNaissance
+   -> Coefficient de Spearman (rho) : 0.0020 | p-value = 9.5006e-01
+
+
+ MATRICE DE CORRÉLATION BIVARIÉE & VIF 
+Matrice de corrélation linéaire bivariée de Pearson (Extrait des fortes liaisons > 0.4) :
+AgeMereActuel            GroupeAgeMere              0.973327
+IndiceRichesse           FrequenceVisionnageTV      0.731436
+TravailActuelMere        ProfessionFemme            0.698620
+AgeMereActuel            RangNaissance              0.673001
+RangNaissance            GroupeAgeMere              0.667102
+IndiceRichesse           MilieuResidence            0.631244
+NiveauEducation          IndiceRichesse             0.567498
+FrequenceVisionnageTV    NiveauEducation            0.529104
+                         FrequenceEcouteRadio       0.480579
+                         MilieuResidence            0.480328
+NombreVisitesPrenatales  IndiceRichesse             0.438695
+FrequenceVisionnageTV    NombreVisitesPrenatales    0.405362
+
+Résultats détaillés du VIF par variable et modalité :
+                Variable       VIF
+           AgeMereActuel 26.378363
+           BirthInterval  1.839226
+ NombreVisitesPrenatales  1.446635
+  AgePremierAccouchement  3.963400
+           RangNaissance  7.047354
+           StatutCensure  1.048977
+           GroupeAgeMere 19.882170
+       StatutMatrimonial  1.050761
+           TypeNaissance  1.062609
+   InitiationAllaitement  1.059688
+                  Region  1.154811
+         MilieuResidence  1.791717
+         NiveauEducation  1.849470
+          IndiceRichesse  3.288076
+              SexeEnfant  1.030221
+        LieuAccouchement  1.319605
+       AccouchementCesar  1.101042
+       TravailActuelMere  2.165053
+        AssuranceMaladie  1.088179
+           ReligionFemme  1.053362
+         ProfessionFemme  2.112731
+FrequenceLeclureJournaux  1.290042
+    FrequenceEcouteRadio  1.454971
+   FrequenceVisionnageTV  2.702442
+
+Conclusion du diagnostic de colinéarité : ATTENTION (Présence de colinéarité élevée > 5, certaines modalités partagent de la variance) | VIF maximum observé = 26.38
